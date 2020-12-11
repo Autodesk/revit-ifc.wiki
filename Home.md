@@ -3,4 +3,4 @@ Welcome to the revit-ifc wiki!
 You will find additional useful information regarding IFCExporter.
 
 # **Useful information**
-1. Mapping Geo-reference in IFC4
+1. [Mapping IFC4 Geo-reference in Revit](https://github.com/Autodesk/revit-ifc/wiki/Mapping-geo-reference-in-IFC4)
