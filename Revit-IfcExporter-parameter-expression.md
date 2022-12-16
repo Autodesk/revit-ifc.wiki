@@ -43,3 +43,21 @@ Simple arithmatic operations are supported for expr:
 
 3. Power operation: in format (a)^2 or (a)^-2
            For example: {($this("Width"))^2
+
+
+## Tips:
+1. Assigning parameter expression to a parameter may be a little repetitive if the same expression is to be used by many objects. To improve the process assigning the parameter expression, one may use a global variable, for example:
+   * Create a global parameter (for example IfcNameExpr)
+   * Assign the expression to the global parameter (e.g. IfcNameExpr)
+
+        ![image](https://user-images.githubusercontent.com/31854582/208154564-8a3dcb40-3927-418c-9b4a-564e86282449.png)
+
+   * Assign the expression to IfcName of the object by simply selecting the global parameter
+
+        ![image](https://user-images.githubusercontent.com/31854582/208156456-865eb31e-cead-4fae-adc4-d7e93174f02c.png)
+
+   * Sample output in the IFC file:
+
+        ![image](https://user-images.githubusercontent.com/31854582/208157026-053f37dd-3655-4d78-a696-72ef80314dbb.png)
+
+
